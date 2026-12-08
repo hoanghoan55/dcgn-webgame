@@ -1,0 +1,1448 @@
+{
+  "ID": "89add871-e736-4df0-8387-25bb1e36319e",
+  "Version": "2.3.4",
+  "Name": "map_14",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 213,
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/map/80014.jpg",
+              "Plist": ""
+            },
+            "Scale9Width": 858,
+            "Scale9Height": 503,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -429.0,
+            "RightMargin": -429.0,
+            "TopMargin": -251.5,
+            "BottomMargin": -251.5,
+            "Tag": 214,
+            "Children": [
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 178.0,
+                  "Y": 79.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.2075,
+                  "Y": 0.1581
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 125.0,
+                "RightMargin": 627.0,
+                "TopMargin": 297.5,
+                "BottomMargin": 79.5,
+                "Tag": 215,
+                "ActionTag": -668464245,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "1_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 91.0,
+                  "Y": 262.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.1061,
+                  "Y": 0.5219
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 69.0,
+                "RightMargin": 745.0,
+                "TopMargin": 208.5,
+                "BottomMargin": 262.5,
+                "Tag": 493,
+                "ActionTag": -1273893876,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "3_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 99.0,
+                  "Y": 197.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.1154,
+                  "Y": 0.3926
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 77.0,
+                "RightMargin": 737.0,
+                "TopMargin": 273.5,
+                "BottomMargin": 197.5,
+                "Tag": 220,
+                "ActionTag": 529348015,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "2_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 265.0,
+                  "Y": 361.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.3089,
+                  "Y": 0.7187
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 243.0,
+                "RightMargin": 571.0,
+                "TopMargin": 109.5,
+                "BottomMargin": 361.5,
+                "Tag": 494,
+                "ActionTag": -231802675,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "5_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 411.5,
+                  "Y": 152.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.4796,
+                  "Y": 0.3022
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 389.5,
+                "RightMargin": 424.5,
+                "TopMargin": 319.0,
+                "BottomMargin": 152.0,
+                "Tag": 496,
+                "ActionTag": 1631794207,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "8_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 470.5,
+                  "Y": 116.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5484,
+                  "Y": 0.2306
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 448.5,
+                "RightMargin": 365.5,
+                "TopMargin": 355.0,
+                "BottomMargin": 116.0,
+                "Tag": 497,
+                "ActionTag": 312472463,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "9_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 531.5,
+                  "Y": 94.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.6195,
+                  "Y": 0.1869
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 509.5,
+                "RightMargin": 304.5,
+                "TopMargin": 377.0,
+                "BottomMargin": 94.0,
+                "Tag": 498,
+                "ActionTag": 17909159,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "10_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 733.5,
+                  "Y": 115.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.8549,
+                  "Y": 0.2286
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 711.5,
+                "RightMargin": 102.5,
+                "TopMargin": 356.0,
+                "BottomMargin": 115.0,
+                "Tag": 499,
+                "ActionTag": -1775827806,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "12_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 642.5,
+                  "Y": 406.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.7488,
+                  "Y": 0.8072
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 620.5,
+                "RightMargin": 193.5,
+                "TopMargin": 65.0,
+                "BottomMargin": 406.0,
+                "Tag": 502,
+                "ActionTag": 1621804211,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "16_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 585.5,
+                  "Y": 367.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.6824,
+                  "Y": 0.7296
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 563.5,
+                "RightMargin": 250.5,
+                "TopMargin": 104.0,
+                "BottomMargin": 367.0,
+                "Tag": 503,
+                "ActionTag": 1069750840,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "17_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 169.0,
+                  "Y": 316.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.197,
+                  "Y": 0.6292
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 116.0,
+                "RightMargin": 636.0,
+                "TopMargin": 60.5,
+                "BottomMargin": 316.5,
+                "Tag": 504,
+                "ActionTag": -1970838744,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "4_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 332.5,
+                  "Y": 333.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.3875,
+                  "Y": 0.662
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 310.5,
+                "RightMargin": 503.5,
+                "TopMargin": 138.0,
+                "BottomMargin": 333.0,
+                "Tag": 495,
+                "ActionTag": -1187484518,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "6_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 336.0,
+                  "Y": 204.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.3916,
+                  "Y": 0.4066
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 283.0,
+                "RightMargin": 469.0,
+                "TopMargin": 172.5,
+                "BottomMargin": 204.5,
+                "Tag": 505,
+                "ActionTag": 1776111547,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "7_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 496.0,
+                  "Y": 292.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5781,
+                  "Y": 0.5815
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 443.0,
+                "RightMargin": 309.0,
+                "TopMargin": 84.5,
+                "BottomMargin": 292.5,
+                "Tag": 506,
+                "ActionTag": -634837163,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "18_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 713.0,
+                  "Y": 276.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.831,
+                  "Y": 0.5497
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 660.0,
+                "RightMargin": 92.0,
+                "TopMargin": 100.5,
+                "BottomMargin": 276.5,
+                "Tag": 507,
+                "ActionTag": -395265125,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "15_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 752.5,
+                  "Y": 211.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.877,
+                  "Y": 0.4195
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 730.5,
+                "RightMargin": 83.5,
+                "TopMargin": 260.0,
+                "BottomMargin": 211.0,
+                "Tag": 501,
+                "ActionTag": -1475058279,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "14_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60144.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 44,
+                "Scale9Height": 32,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 773.5,
+                  "Y": 156.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.9015,
+                  "Y": 0.3101
+                },
+                "PreSize": {
+                  "X": 0.0513,
+                  "Y": 0.0636
+                },
+                "LeftMargin": 751.5,
+                "RightMargin": 62.5,
+                "TopMargin": 315.0,
+                "BottomMargin": 156.0,
+                "Tag": 500,
+                "ActionTag": -899524278,
+                "Size": {
+                  "X": 44.0,
+                  "Y": 32.0
+                },
+                "Name": "13_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60145.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 106,
+                "Scale9Height": 126,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5
+                },
+                "Position": {
+                  "X": 639.0,
+                  "Y": 76.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.7448,
+                  "Y": 0.1521
+                },
+                "PreSize": {
+                  "X": 0.1235,
+                  "Y": 0.2505
+                },
+                "LeftMargin": 586.0,
+                "RightMargin": 166.0,
+                "TopMargin": 300.5,
+                "BottomMargin": 76.5,
+                "Tag": 508,
+                "ActionTag": 1503732800,
+                "Size": {
+                  "X": 106.0,
+                  "Y": 126.0
+                },
+                "Name": "11_bt",
+                "ctype": "ButtonObjectData"
+              }
+            ],
+            "ActionTag": 640358616,
+            "Size": {
+              "X": 858.0,
+              "Y": 503.0
+            },
+            "Name": "bg_img",
+            "ctype": "ImageViewObjectData"
+          }
+        ],
+        "Size": {
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "Name": "Node",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/label/FZY4JW.TTF",
+        "Resources/map/80014.jpg",
+        "Resources/misc/60144.png",
+        "Resources/misc/60145.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Node"
+}

@@ -1,0 +1,251 @@
+{
+  "ID": "5a239c03-3895-4fa2-9fe0-72244b28b57c",
+  "Version": "2.3.4",
+  "Name": "guide_panel",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/home/ui_effect_guide.ExportJson",
+              "Plist": ""
+            },
+            "IsLoop": false,
+            "IsAutoPlay": true,
+            "CurrentAnimationName": "action",
+            "AnchorPoint": {},
+            "Position": {
+              "X": 114.0,
+              "Y": 138.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": true,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": 114.0,
+            "RightMargin": -114.0,
+            "TopMargin": -138.0,
+            "BottomMargin": 138.0,
+            "Tag": 2,
+            "ActionTag": 1444554049,
+            "Size": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Name": "guide_finger",
+            "ctype": "ArmatureNodeObjectData"
+          },
+          {
+            "FontSize": 14,
+            "ButtonText": "",
+            "FontResource": {
+              "Type": "Normal",
+              "Path": "Resources/label/FZY4JW.TTF",
+              "Plist": ""
+            },
+            "TextColor": {
+              "R": 65,
+              "G": 65,
+              "B": 70
+            },
+            "DisabledFileData": {
+              "Type": "Normal",
+              "Path": "Resources/misc/60191.png",
+              "Plist": ""
+            },
+            "PressedFileData": {
+              "Type": "Normal",
+              "Path": "Resources/misc/60191.png",
+              "Plist": ""
+            },
+            "NormalFileData": {
+              "Type": "Normal",
+              "Path": "Resources/misc/60191.png",
+              "Plist": ""
+            },
+            "Scale9Width": 25,
+            "Scale9Height": 25,
+            "OutlineSize": 0,
+            "OutlineColor": {
+              "G": 0,
+              "B": 0
+            },
+            "ShadowColor": {
+              "G": 127,
+              "B": 80
+            },
+            "ShadowOffsetX": 0.0,
+            "ShadowOffsetY": 0.0,
+            "TouchEnable": true,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 189.0,
+              "Y": -69.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": 167.5,
+            "RightMargin": -210.5,
+            "TopMargin": 47.5,
+            "BottomMargin": -90.5,
+            "Tag": 22,
+            "ActionTag": -1820465447,
+            "Size": {
+              "X": 43.0,
+              "Y": 43.0
+            },
+            "Name": "close_bt",
+            "ctype": "ButtonObjectData"
+          },
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/panel/30054.png",
+              "Plist": ""
+            },
+            "Scale9Width": 549,
+            "Scale9Height": 305,
+            "AnchorPoint": {},
+            "Position": {
+              "X": -560.0,
+              "Y": -143.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -560.0,
+            "RightMargin": 11.0,
+            "TopMargin": -162.0,
+            "BottomMargin": -143.0,
+            "Tag": 3,
+            "Children": [
+              {
+                "IsCustomSize": true,
+                "FontSize": 23,
+                "LabelText": "aaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "R": 110,
+                  "G": 110,
+                  "B": 110
+                },
+                "ShadowOffsetX": 2.0,
+                "ShadowOffsetY": -2.0,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 377.998,
+                  "Y": 72.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.6885,
+                  "Y": 0.2377
+                },
+                "PreSize": {
+                  "X": 0.51,
+                  "Y": 0.2951
+                },
+                "LeftMargin": 237.998,
+                "RightMargin": 31.002,
+                "TopMargin": 187.5,
+                "BottomMargin": 27.5,
+                "Tag": 4,
+                "ActionTag": -1169293374,
+                "Size": {
+                  "X": 280.0,
+                  "Y": 90.0
+                },
+                "Name": "say_text",
+                "ctype": "TextObjectData"
+              }
+            ],
+            "ActionTag": -1025286953,
+            "Size": {
+              "X": 549.0,
+              "Y": 305.0
+            },
+            "Name": "guide_say_bg_img",
+            "ctype": "ImageViewObjectData"
+          }
+        ],
+        "Size": {
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "Name": "Node",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/home/ui_effect_guide.ExportJson",
+        "Resources/home/ui_effect_guide0.plist",
+        "Resources/home/ui_effect_guide0.png",
+        "Resources/label/FZY4JW.TTF",
+        "Resources/misc/60191.png",
+        "Resources/panel/30054.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Node"
+}

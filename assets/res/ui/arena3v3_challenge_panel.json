@@ -1,0 +1,804 @@
+{
+  "ID": "997b7ce6-2cc0-4b4e-88ea-457ef41b131c",
+  "Version": "2.3.4",
+  "Name": "arena3v3_challenge_panel",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 828,
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/9png/20004.png",
+              "Plist": ""
+            },
+            "Scale9Enable": true,
+            "Scale9OriginX": 47,
+            "Scale9OriginY": 50,
+            "Scale9Width": 174,
+            "Scale9Height": 149,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -375.0,
+            "RightMargin": -375.0,
+            "TopMargin": -235.0,
+            "BottomMargin": -235.0,
+            "Tag": 829,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/9png/20034.png",
+                  "Plist": ""
+                },
+                "Scale9Enable": true,
+                "Scale9OriginX": 16,
+                "Scale9OriginY": 16,
+                "Scale9Width": 18,
+                "Scale9Height": 18,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 128.5001,
+                  "Y": 262.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.1713,
+                  "Y": 0.5585
+                },
+                "PreSize": {
+                  "X": 0.264,
+                  "Y": 0.7191
+                },
+                "LeftMargin": 29.5001,
+                "RightMargin": 522.4999,
+                "TopMargin": 38.5,
+                "BottomMargin": 93.5,
+                "Tag": 169,
+                "Children": [
+                  {
+                    "FileData": {
+                      "Type": "Default",
+                      "Path": "Default/ImageFile.png",
+                      "Plist": ""
+                    },
+                    "Scale9Width": 46,
+                    "Scale9Height": 46,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 99.0,
+                      "Y": 275.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5,
+                      "Y": 0.8136
+                    },
+                    "PreSize": {
+                      "X": 0.2323,
+                      "Y": 0.1361
+                    },
+                    "HorizontalEdge": "BothEdge",
+                    "LeftMargin": 76.0,
+                    "RightMargin": 76.0,
+                    "TopMargin": 40.0,
+                    "BottomMargin": 252.0,
+                    "Tag": 170,
+                    "ActionTag": -545177838,
+                    "Size": {
+                      "X": 46.0,
+                      "Y": 46.0
+                    },
+                    "Name": "player_item_img",
+                    "ctype": "ImageViewObjectData"
+                  },
+                  {
+                    "FontSize": 22,
+                    "LabelText": "aaaa",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "OutlineEnabled": true,
+                    "ShadowColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowOffsetX": 1.0,
+                    "ShadowOffsetY": -2.0,
+                    "ShadowEnabled": true,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 99.0,
+                      "Y": 168.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5,
+                      "Y": 0.497
+                    },
+                    "PreSize": {
+                      "X": 0.4596,
+                      "Y": 0.0828
+                    },
+                    "LeftMargin": 53.5,
+                    "RightMargin": 53.5,
+                    "TopMargin": 156.0,
+                    "BottomMargin": 154.0,
+                    "Tag": 171,
+                    "ActionTag": 1412760664,
+                    "Size": {
+                      "X": 91.0,
+                      "Y": 28.0
+                    },
+                    "Name": "match_player_name_text",
+                    "ctype": "TextObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "LabelText": "Hạng: ",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineSize": 0,
+                    "OutlineColor": {
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowColor": {
+                      "G": 127,
+                      "B": 80
+                    },
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "AnchorPoint": {
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 31.185,
+                      "Y": 137.5
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {
+                      "R": 80,
+                      "G": 50,
+                      "B": 12
+                    },
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.1575,
+                      "Y": 0.4068
+                    },
+                    "PreSize": {
+                      "X": 0.2525,
+                      "Y": 0.071
+                    },
+                    "HorizontalEdge": "BothEdge",
+                    "LeftMargin": 31.185,
+                    "RightMargin": 116.815,
+                    "TopMargin": 188.5,
+                    "BottomMargin": 125.5,
+                    "Tag": 172,
+                    "ActionTag": -1275418006,
+                    "Size": {
+                      "X": 50.0,
+                      "Y": 24.0
+                    },
+                    "Name": "Text",
+                    "ctype": "TextObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "LabelText": "Thắng:",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineSize": 0,
+                    "OutlineColor": {
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowColor": {
+                      "G": 127,
+                      "B": 80
+                    },
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "AnchorPoint": {
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 31.185,
+                      "Y": 108.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {
+                      "R": 80,
+                      "G": 50,
+                      "B": 12
+                    },
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.1575,
+                      "Y": 0.3195
+                    },
+                    "PreSize": {
+                      "X": 0.3535,
+                      "Y": 0.071
+                    },
+                    "HorizontalEdge": "BothEdge",
+                    "LeftMargin": 31.185,
+                    "RightMargin": 96.815,
+                    "TopMargin": 218.0,
+                    "BottomMargin": 96.0,
+                    "Tag": 173,
+                    "ActionTag": -381082918,
+                    "Size": {
+                      "X": 70.0,
+                      "Y": 24.0
+                    },
+                    "Name": "Text",
+                    "ctype": "TextObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "LabelText": "29999",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "OutlineEnabled": true,
+                    "ShadowColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowOffsetX": 1.0,
+                    "ShadowOffsetY": -2.0,
+                    "ShadowEnabled": true,
+                    "AnchorPoint": {
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 112.0,
+                      "Y": 137.5
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {
+                      "R": 187,
+                      "G": 233
+                    },
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5657,
+                      "Y": 0.4068
+                    },
+                    "PreSize": {
+                      "X": 0.298,
+                      "Y": 0.0769
+                    },
+                    "LeftMargin": 112.0,
+                    "RightMargin": 27.0,
+                    "TopMargin": 187.5,
+                    "BottomMargin": 124.5,
+                    "Tag": 174,
+                    "ActionTag": -658681288,
+                    "Size": {
+                      "X": 59.0,
+                      "Y": 26.0
+                    },
+                    "Name": "match_player_rank_text",
+                    "ctype": "TextObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "LabelText": "2003",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "OutlineEnabled": true,
+                    "ShadowColor": {
+                      "R": 0,
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowOffsetX": 1.0,
+                    "ShadowOffsetY": -2.0,
+                    "ShadowEnabled": true,
+                    "AnchorPoint": {
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 112.0,
+                      "Y": 108.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5657,
+                      "Y": 0.3195
+                    },
+                    "PreSize": {
+                      "X": 0.2424,
+                      "Y": 0.0769
+                    },
+                    "LeftMargin": 112.0,
+                    "RightMargin": 38.0,
+                    "TopMargin": 217.0,
+                    "BottomMargin": 95.0,
+                    "Tag": 175,
+                    "ActionTag": -2103174819,
+                    "Size": {
+                      "X": 48.0,
+                      "Y": 26.0
+                    },
+                    "Name": "win_times_text",
+                    "ctype": "TextObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "ButtonText": "Khiêu Chiến",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "TextColor": {
+                      "R": 80,
+                      "G": 30,
+                      "B": 10
+                    },
+                    "DisabledFileData": {
+                      "Type": "Normal",
+                      "Path": "Resources/button/10002.png",
+                      "Plist": ""
+                    },
+                    "PressedFileData": {
+                      "Type": "Normal",
+                      "Path": "Resources/button/10002.png",
+                      "Plist": ""
+                    },
+                    "NormalFileData": {
+                      "Type": "Normal",
+                      "Path": "Resources/button/10001.png",
+                      "Plist": ""
+                    },
+                    "Scale9Enable": true,
+                    "Scale9OriginX": 40,
+                    "Scale9OriginY": 20,
+                    "Scale9Width": 19,
+                    "Scale9Height": 20,
+                    "OutlineSize": 0,
+                    "OutlineColor": {
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowColor": {
+                      "G": 127,
+                      "B": 80
+                    },
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "TouchEnable": true,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 98.5,
+                      "Y": 47.0496
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.4975,
+                      "Y": 0.1392
+                    },
+                    "PreSize": {
+                      "X": 0.6061,
+                      "Y": 0.1775
+                    },
+                    "VerticalEdge": "BothEdge",
+                    "LeftMargin": 38.5,
+                    "RightMargin": 39.5,
+                    "TopMargin": 260.9504,
+                    "BottomMargin": 17.0496,
+                    "Tag": 176,
+                    "ActionTag": -1763632255,
+                    "Size": {
+                      "X": 120.0,
+                      "Y": 60.0
+                    },
+                    "Name": "challenge_bt",
+                    "ctype": "ButtonObjectData"
+                  },
+                  {
+                    "FileData": {
+                      "Type": "Normal",
+                      "Path": "Resources/panel/30008.png",
+                      "Plist": ""
+                    },
+                    "Scale9Width": 87,
+                    "Scale9Height": 25,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 99.5,
+                      "Y": 201.5
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5025,
+                      "Y": 0.5962
+                    },
+                    "PreSize": {
+                      "X": 0.4394,
+                      "Y": 0.074
+                    },
+                    "LeftMargin": 56.0,
+                    "RightMargin": 55.0,
+                    "TopMargin": 124.0,
+                    "BottomMargin": 189.0,
+                    "Tag": 341,
+                    "ActionTag": -1684574197,
+                    "Size": {
+                      "X": 87.0,
+                      "Y": 25.0
+                    },
+                    "Name": "Image",
+                    "ctype": "ImageViewObjectData"
+                  },
+                  {
+                    "FontSize": 20,
+                    "LabelText": "100",
+                    "FontResource": {
+                      "Type": "Normal",
+                      "Path": "Resources/label/FZY4JW.TTF",
+                      "Plist": ""
+                    },
+                    "OutlineSize": 0,
+                    "OutlineColor": {
+                      "G": 0,
+                      "B": 0
+                    },
+                    "ShadowColor": {
+                      "G": 127,
+                      "B": 80
+                    },
+                    "ShadowOffsetX": 0.0,
+                    "ShadowOffsetY": 0.0,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 119.5,
+                      "Y": 200.5
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.6035,
+                      "Y": 0.5932
+                    },
+                    "PreSize": {
+                      "X": 0.1667,
+                      "Y": 0.071
+                    },
+                    "LeftMargin": 103.0,
+                    "RightMargin": 62.0,
+                    "TopMargin": 125.5,
+                    "BottomMargin": 188.5,
+                    "Tag": 340,
+                    "ActionTag": 1703445084,
+                    "Size": {
+                      "X": 33.0,
+                      "Y": 24.0
+                    },
+                    "Name": "player_level_text",
+                    "ctype": "TextObjectData"
+                  }
+                ],
+                "ActionTag": 1961374356,
+                "Size": {
+                  "X": 198.0,
+                  "Y": 338.0
+                },
+                "Name": "match_player_img_bg",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FontSize": 14,
+                "ButtonText": "",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 65,
+                  "G": 65,
+                  "B": 70
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10094.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10094.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10093.png",
+                  "Plist": ""
+                },
+                "Scale9Enable": true,
+                "Scale9Width": 76,
+                "Scale9Height": 77,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 793.0,
+                  "Y": 432.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 1.0573,
+                  "Y": 0.9191
+                },
+                "PreSize": {
+                  "X": 0.1013,
+                  "Y": 0.1617
+                },
+                "LeftMargin": 755.0,
+                "RightMargin": -81.0,
+                "BottomMargin": 394.0,
+                "Tag": 383,
+                "ActionTag": 1888541102,
+                "Size": {
+                  "X": 76.0,
+                  "Y": 76.0
+                },
+                "Name": "close_bt",
+                "ctype": "ButtonObjectData"
+              },
+              {
+                "FontSize": 20,
+                "ButtonText": "Đổi Hết",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "TextColor": {
+                  "R": 80,
+                  "G": 30,
+                  "B": 10
+                },
+                "DisabledFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10002.png",
+                  "Plist": ""
+                },
+                "PressedFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10002.png",
+                  "Plist": ""
+                },
+                "NormalFileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/button/10001.png",
+                  "Plist": ""
+                },
+                "Scale9Enable": true,
+                "Scale9OriginX": 40,
+                "Scale9OriginY": 20,
+                "Scale9Width": 19,
+                "Scale9Height": 20,
+                "OutlineSize": 0,
+                "OutlineColor": {
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowColor": {
+                  "G": 127,
+                  "B": 80
+                },
+                "ShadowOffsetX": 0.0,
+                "ShadowOffsetY": 0.0,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 375.0,
+                  "Y": 61.57
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PositionPercentXEnabled": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.131
+                },
+                "PreSize": {
+                  "X": 0.16,
+                  "Y": 0.1277
+                },
+                "LeftMargin": 315.0,
+                "RightMargin": 315.0,
+                "TopMargin": 378.43,
+                "BottomMargin": 31.57,
+                "Tag": 177,
+                "ActionTag": 1565606338,
+                "Size": {
+                  "X": 120.0,
+                  "Y": 60.0
+                },
+                "Name": "refresh_bt",
+                "ctype": "ButtonObjectData"
+              }
+            ],
+            "ActionTag": -1983976714,
+            "Size": {
+              "X": 750.0,
+              "Y": 470.0
+            },
+            "Name": "bg_img",
+            "ctype": "ImageViewObjectData"
+          }
+        ],
+        "Size": {
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "Name": "Node",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Default/ImageFile.png",
+        "Resources/9png/20004.png",
+        "Resources/9png/20034.png",
+        "Resources/button/10001.png",
+        "Resources/button/10002.png",
+        "Resources/button/10093.png",
+        "Resources/button/10094.png",
+        "Resources/label/FZY4JW.TTF",
+        "Resources/panel/30008.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Node"
+}

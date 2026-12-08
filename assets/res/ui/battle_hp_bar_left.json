@@ -1,0 +1,161 @@
+{
+  "ID": "743af86b-a4b6-46c3-ae85-d33bcd748b7f",
+  "Version": "2.3.4",
+  "Name": "battle_hp_bar_left",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 96,
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/battle/70001.png",
+              "Plist": ""
+            },
+            "Scale9Width": 75,
+            "Scale9Height": 10,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -37.5,
+            "RightMargin": -37.5,
+            "TopMargin": -5.0,
+            "BottomMargin": -5.0,
+            "Tag": 98,
+            "ActionTag": 1390569207,
+            "Size": {
+              "X": 75.0,
+              "Y": 10.0
+            },
+            "Name": "Image",
+            "ctype": "ImageViewObjectData"
+          },
+          {
+            "ProgressInfo": 100,
+            "ImageFileData": {
+              "Type": "Normal",
+              "Path": "Resources/battle/70004.png",
+              "Plist": ""
+            },
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -37.5,
+            "RightMargin": -37.5,
+            "TopMargin": -5.0,
+            "BottomMargin": -5.0,
+            "Tag": 262,
+            "ActionTag": -1209581505,
+            "Size": {
+              "X": 75.0,
+              "Y": 10.0
+            },
+            "Name": "hp_loading_bar",
+            "ctype": "LoadingBarObjectData"
+          },
+          {
+            "ProgressInfo": 100,
+            "ImageFileData": {
+              "Type": "Normal",
+              "Path": "Resources/battle/70002.png",
+              "Plist": ""
+            },
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "PreSize": {
+              "X": 0.0,
+              "Y": 0.0
+            },
+            "LeftMargin": -37.5,
+            "RightMargin": -37.5,
+            "TopMargin": -5.0,
+            "BottomMargin": -5.0,
+            "Tag": 97,
+            "ActionTag": -786264783,
+            "Size": {
+              "X": 75.0,
+              "Y": 10.0
+            },
+            "Name": "hp_above_loading_bar",
+            "ctype": "LoadingBarObjectData"
+          }
+        ],
+        "Size": {
+          "X": 0.0,
+          "Y": 0.0
+        },
+        "Name": "Node",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/battle/70001.png",
+        "Resources/battle/70002.png",
+        "Resources/battle/70004.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Node"
+}

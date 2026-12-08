@@ -1,0 +1,432 @@
+{
+  "ID": "6c13571b-ac37-4c7f-b541-b4baea432709",
+  "Version": "2.3.4",
+  "Name": "scroll_scene",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 208,
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/9png/20004.png",
+              "Plist": ""
+            },
+            "Scale9Enable": true,
+            "Scale9OriginX": 50,
+            "Scale9OriginY": 50,
+            "Scale9Width": 168,
+            "Scale9Height": 149,
+            "AnchorPoint": {
+              "ScaleX": 0.5
+            },
+            "Position": {
+              "X": 480.0,
+              "Y": 4.992
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.5,
+              "Y": 0.0078
+            },
+            "PreSize": {
+              "X": 0.9073,
+              "Y": 0.875
+            },
+            "HorizontalEdge": "BothEdge",
+            "VerticalEdge": "BothEdge",
+            "LeftMargin": 44.5,
+            "RightMargin": 44.5,
+            "TopMargin": 75.008,
+            "BottomMargin": 4.992,
+            "Tag": 229,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30094.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 84,
+                "Scale9OriginY": 121,
+                "Scale9Width": 88,
+                "Scale9Height": 126,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 156.78,
+                  "Y": 260.008
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PositionPercentXEnabled": true,
+                "PrePosition": {
+                  "X": 0.18,
+                  "Y": 0.4643
+                },
+                "PreSize": {
+                  "X": 0.2939,
+                  "Y": 0.6571
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 28.78,
+                "RightMargin": 586.22,
+                "TopMargin": 115.992,
+                "BottomMargin": 76.008,
+                "Tag": 230,
+                "ActionTag": 552123934,
+                "Size": {
+                  "X": 256.0,
+                  "Y": 368.0
+                },
+                "Name": "img",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30095.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 84,
+                "Scale9OriginY": 121,
+                "Scale9Width": 88,
+                "Scale9Height": 126,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 435.5,
+                  "Y": 260.008
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PositionPercentXEnabled": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.4643
+                },
+                "PreSize": {
+                  "X": 0.2939,
+                  "Y": 0.6571
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 307.5,
+                "RightMargin": 307.5,
+                "TopMargin": 115.992,
+                "BottomMargin": 76.008,
+                "Tag": 1485,
+                "ActionTag": -1361634150,
+                "Size": {
+                  "X": 256.0,
+                  "Y": 368.0
+                },
+                "Name": "img",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30096.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 84,
+                "Scale9OriginY": 121,
+                "Scale9Width": 88,
+                "Scale9Height": 126,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 714.22,
+                  "Y": 260.008
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PositionPercentXEnabled": true,
+                "PrePosition": {
+                  "X": 0.82,
+                  "Y": 0.4643
+                },
+                "PreSize": {
+                  "X": 0.2939,
+                  "Y": 0.6571
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 586.22,
+                "RightMargin": 28.78,
+                "TopMargin": 115.992,
+                "BottomMargin": 76.008,
+                "Tag": 1486,
+                "ActionTag": -2037312730,
+                "Size": {
+                  "X": 256.0,
+                  "Y": 368.0
+                },
+                "Name": "img",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 182.6992,
+                  "Y": 260.008
+                },
+                "Scale": {
+                  "ScaleX": 0.65,
+                  "ScaleY": 0.65
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.2098,
+                  "Y": 0.4643
+                },
+                "PreSize": {
+                  "X": 0.4569,
+                  "Y": 0.7143
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": -16.3008,
+                "RightMargin": 489.3008,
+                "TopMargin": 99.992,
+                "BottomMargin": 60.008,
+                "Tag": 232,
+                "ActionTag": -568769183,
+                "Size": {
+                  "X": 398.0,
+                  "Y": 400.0
+                },
+                "Name": "map_1_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 440.5,
+                  "Y": 267.008
+                },
+                "Scale": {
+                  "ScaleX": 0.75,
+                  "ScaleY": 0.75
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5057,
+                  "Y": 0.4768
+                },
+                "PreSize": {
+                  "X": 0.4592,
+                  "Y": 0.7143
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 240.5,
+                "RightMargin": 230.5,
+                "TopMargin": 92.992,
+                "BottomMargin": 67.008,
+                "Tag": 233,
+                "ActionTag": 1122761656,
+                "Size": {
+                  "X": 400.0,
+                  "Y": 400.0
+                },
+                "Name": "map_2_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 729.5,
+                  "Y": 280.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.8375,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.2296,
+                  "Y": 0.7143
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 629.5,
+                "RightMargin": 41.5,
+                "TopMargin": 80.0,
+                "BottomMargin": 80.0,
+                "Tag": 234,
+                "ActionTag": -1497737457,
+                "Size": {
+                  "X": 200.0,
+                  "Y": 400.0
+                },
+                "Name": "map_3_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/50038.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 485,
+                "Scale9Height": 58,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 435.4999,
+                  "Y": 547.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.9768
+                },
+                "PreSize": {
+                  "X": 0.5568,
+                  "Y": 0.1036
+                },
+                "HorizontalEdge": "BothEdge",
+                "LeftMargin": 192.9999,
+                "RightMargin": 193.0001,
+                "TopMargin": -16.0,
+                "BottomMargin": 518.0,
+                "Tag": 446,
+                "ActionTag": -730325351,
+                "Size": {
+                  "X": 485.0,
+                  "Y": 58.0
+                },
+                "Name": "title_img",
+                "ctype": "ImageViewObjectData"
+              }
+            ],
+            "ActionTag": 404741177,
+            "Size": {
+              "X": 871.0,
+              "Y": 560.0
+            },
+            "Name": "bg_img",
+            "ctype": "ImageViewObjectData"
+          }
+        ],
+        "Size": {
+          "X": 960.0,
+          "Y": 640.0
+        },
+        "Name": "scrollScene",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/9png/20004.png",
+        "Resources/label/50038.png",
+        "Resources/panel/30094.png",
+        "Resources/panel/30095.png",
+        "Resources/panel/30096.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Scene"
+}

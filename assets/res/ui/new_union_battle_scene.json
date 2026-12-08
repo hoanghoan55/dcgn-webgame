@@ -1,0 +1,1201 @@
+{
+  "ID": "7353eec9-c39a-42a5-b2b8-303d5c5a443b",
+  "Version": "2.3.4",
+  "Name": "new_union_battle_scene",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 154,
+        "Children": [
+          {
+            "InnerNodeSize": {
+              "Width": 3000,
+              "Height": 720
+            },
+            "ScrollDirectionType": "Horizontal",
+            "ClipAble": false,
+            "BackColorAlpha": 102,
+            "SingleColor": {
+              "G": 150,
+              "B": 100
+            },
+            "FirstColor": {
+              "G": 150,
+              "B": 100
+            },
+            "EndColor": {},
+            "ColorVector": {
+              "ScaleY": 1.0
+            },
+            "Scale9Width": 1,
+            "Scale9Height": 1,
+            "TouchEnable": true,
+            "StretchWidthEnable": true,
+            "AnchorPoint": {},
+            "Position": {
+              "X": 0.0,
+              "Y": -39.9975
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0,
+              "Y": -0.0625
+            },
+            "PreSize": {
+              "X": 1.0,
+              "Y": 1.125
+            },
+            "TopMargin": -40.0025,
+            "BottomMargin": -39.9975,
+            "Tag": 760,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30087.jpg",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 990,
+                "Scale9OriginY": 237,
+                "Scale9Width": 1020,
+                "Scale9Height": 246,
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "PreSize": {
+                  "X": 1.0,
+                  "Y": 1.0
+                },
+                "Tag": 761,
+                "ActionTag": 1599696114,
+                "Size": {
+                  "X": 3000.0,
+                  "Y": 720.0
+                },
+                "Name": "bg_img",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "PreSize": {
+                  "X": 0.5,
+                  "Y": 1.0
+                },
+                "RightMargin": 1500.0,
+                "Tag": 849,
+                "Children": [
+                  {
+                    "FileData": {
+                      "Type": "Default",
+                      "Path": "Default/ImageFile.png",
+                      "Plist": ""
+                    },
+                    "Scale9OriginX": 15,
+                    "Scale9OriginY": 15,
+                    "Scale9Width": 16,
+                    "Scale9Height": 16,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 92.0,
+                      "Y": 365.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.0613,
+                      "Y": 0.5069
+                    },
+                    "PreSize": {
+                      "X": 0.0533,
+                      "Y": 0.1111
+                    },
+                    "LeftMargin": 52.0,
+                    "RightMargin": 1368.0,
+                    "TopMargin": 315.0,
+                    "BottomMargin": 325.0,
+                    "Tag": 848,
+                    "ActionTag": 1279662383,
+                    "Size": {
+                      "X": 80.0,
+                      "Y": 80.0
+                    },
+                    "Name": "player_img_1",
+                    "ctype": "ImageViewObjectData"
+                  },
+                  {
+                    "FileData": {
+                      "Type": "Default",
+                      "Path": "Default/ImageFile.png",
+                      "Plist": ""
+                    },
+                    "Scale9OriginX": 15,
+                    "Scale9OriginY": 15,
+                    "Scale9Width": 16,
+                    "Scale9Height": 16,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 244.0,
+                      "Y": 113.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.1627,
+                      "Y": 0.1569
+                    },
+                    "PreSize": {
+                      "X": 0.0533,
+                      "Y": 0.1111
+                    },
+                    "LeftMargin": 204.0,
+                    "RightMargin": 1216.0,
+                    "TopMargin": 567.0,
+                    "BottomMargin": 73.0,
+                    "Tag": 850,
+                    "ActionTag": -1423881905,
+                    "Size": {
+                      "X": 80.0,
+                      "Y": 80.0
+                    },
+                    "Name": "player_img_2",
+                    "ctype": "ImageViewObjectData"
+                  }
+                ],
+                "ActionTag": -1575572070,
+                "Size": {
+                  "X": 1500.0,
+                  "Y": 720.0
+                },
+                "Name": "left_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 1500.0,
+                  "Y": 0.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.0
+                },
+                "PreSize": {
+                  "X": 0.5,
+                  "Y": 1.0
+                },
+                "LeftMargin": 1500.0,
+                "Tag": 855,
+                "Children": [
+                  {
+                    "FileData": {
+                      "Type": "Default",
+                      "Path": "Default/ImageFile.png",
+                      "Plist": ""
+                    },
+                    "Scale9OriginX": 15,
+                    "Scale9OriginY": 15,
+                    "Scale9Width": 16,
+                    "Scale9Height": 16,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 1355.0,
+                      "Y": 365.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.9033,
+                      "Y": 0.5069
+                    },
+                    "PreSize": {
+                      "X": 0.0467,
+                      "Y": 0.0972
+                    },
+                    "LeftMargin": 1320.0,
+                    "RightMargin": 110.0,
+                    "TopMargin": 320.0,
+                    "BottomMargin": 330.0,
+                    "Tag": 856,
+                    "ActionTag": -1200187687,
+                    "Size": {
+                      "X": 70.0,
+                      "Y": 70.0
+                    },
+                    "Name": "player_img_1",
+                    "ctype": "ImageViewObjectData"
+                  },
+                  {
+                    "FileData": {
+                      "Type": "Default",
+                      "Path": "Default/ImageFile.png",
+                      "Plist": ""
+                    },
+                    "Scale9OriginX": 15,
+                    "Scale9OriginY": 15,
+                    "Scale9Width": 16,
+                    "Scale9Height": 16,
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 1215.0,
+                      "Y": 597.0
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.81,
+                      "Y": 0.8292
+                    },
+                    "PreSize": {
+                      "X": 0.0433,
+                      "Y": 0.0903
+                    },
+                    "LeftMargin": 1182.5,
+                    "RightMargin": 252.5,
+                    "TopMargin": 90.5,
+                    "BottomMargin": 564.5,
+                    "Tag": 857,
+                    "ActionTag": -169377880,
+                    "Size": {
+                      "X": 65.0,
+                      "Y": 65.0
+                    },
+                    "Name": "player_img_2",
+                    "ctype": "ImageViewObjectData"
+                  }
+                ],
+                "ActionTag": 1134899981,
+                "Size": {
+                  "X": 1500.0,
+                  "Y": 720.0
+                },
+                "Name": "right_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/home/union_battle_effect.ExportJson",
+                  "Plist": ""
+                },
+                "IsLoop": true,
+                "IsAutoPlay": true,
+                "CurrentAnimationName": "action_2",
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 1500.0,
+                  "Y": 519.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.7208
+                },
+                "PreSize": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "LeftMargin": 1500.0,
+                "RightMargin": 1500.0,
+                "TopMargin": 201.0,
+                "BottomMargin": 519.0,
+                "Tag": 79,
+                "ActionTag": 2085819102,
+                "Size": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Name": "effect_armature_1",
+                "ctype": "ArmatureNodeObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/home/union_battle_effect.ExportJson",
+                  "Plist": ""
+                },
+                "IsLoop": true,
+                "IsAutoPlay": true,
+                "CurrentAnimationName": "action_2",
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 1500.0,
+                  "Y": 401.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.5569
+                },
+                "PreSize": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "LeftMargin": 1500.0,
+                "RightMargin": 1500.0,
+                "TopMargin": 319.0,
+                "BottomMargin": 401.0,
+                "Tag": 837,
+                "ActionTag": -285146449,
+                "Size": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Name": "effect_armature_2",
+                "ctype": "ArmatureNodeObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/home/union_battle_effect.ExportJson",
+                  "Plist": ""
+                },
+                "IsLoop": true,
+                "IsAutoPlay": true,
+                "CurrentAnimationName": "action_2",
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 1500.0,
+                  "Y": 283.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.3931
+                },
+                "PreSize": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "LeftMargin": 1500.0,
+                "RightMargin": 1500.0,
+                "TopMargin": 437.0,
+                "BottomMargin": 283.0,
+                "Tag": 838,
+                "ActionTag": 1337823249,
+                "Size": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Name": "effect_armature_3",
+                "ctype": "ArmatureNodeObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/home/union_battle_effect.ExportJson",
+                  "Plist": ""
+                },
+                "IsLoop": true,
+                "IsAutoPlay": true,
+                "CurrentAnimationName": "action_2",
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 1500.0,
+                  "Y": 165.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.2292
+                },
+                "PreSize": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "LeftMargin": 1500.0,
+                "RightMargin": 1500.0,
+                "TopMargin": 555.0,
+                "BottomMargin": 165.0,
+                "Tag": 839,
+                "ActionTag": -1929423871,
+                "Size": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Name": "effect_armature_4",
+                "ctype": "ArmatureNodeObjectData"
+              }
+            ],
+            "ActionTag": 713413384,
+            "Size": {
+              "X": 960.0,
+              "Y": 720.0
+            },
+            "Name": "scroll_view",
+            "ctype": "ScrollViewObjectData"
+          },
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/misc/60210.png",
+              "Plist": ""
+            },
+            "Scale9Enable": true,
+            "Scale9OriginX": 40,
+            "Scale9OriginY": 19,
+            "Scale9Width": 42,
+            "Scale9Height": 21,
+            "AnchorPoint": {
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 150.0,
+              "Y": 618.5
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.1563,
+              "Y": 0.9664
+            },
+            "PreSize": {
+              "X": 0.2562,
+              "Y": 0.0703
+            },
+            "HorizontalEdge": "LeftEdge",
+            "VerticalEdge": "TopEdge",
+            "LeftMargin": 150.0,
+            "RightMargin": 564.0,
+            "TopMargin": -1.0,
+            "BottomMargin": 596.0,
+            "Tag": 685,
+            "Children": [
+              {
+                "FontSize": 20,
+                "LabelText": "Guild Chiến kết thúc:",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "OutlineColor": {
+                  "R": 0,
+                  "G": 0,
+                  "B": 0
+                },
+                "OutlineEnabled": true,
+                "ShadowColor": {
+                  "R": 0,
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowOffsetX": 1.0,
+                "ShadowOffsetY": -2.0,
+                "ShadowEnabled": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 95.0,
+                  "Y": 22.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {
+                  "R": 230,
+                  "G": 180,
+                  "B": 80
+                },
+                "IconVisible": false,
+                "PositionPercentYEnabled": true,
+                "PrePosition": {
+                  "X": 0.3862,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.6951,
+                  "Y": 0.5778
+                },
+                "LeftMargin": 9.5,
+                "RightMargin": 65.5,
+                "TopMargin": 9.5,
+                "BottomMargin": 9.5,
+                "Tag": 686,
+                "ActionTag": 285337580,
+                "Size": {
+                  "X": 171.0,
+                  "Y": 26.0
+                },
+                "Name": "Text",
+                "ctype": "TextObjectData"
+              },
+              {
+                "FontSize": 20,
+                "LabelText": "00:00",
+                "FontResource": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/FZY4JW.TTF",
+                  "Plist": ""
+                },
+                "OutlineColor": {
+                  "R": 0,
+                  "G": 0,
+                  "B": 0
+                },
+                "OutlineEnabled": true,
+                "ShadowColor": {
+                  "R": 0,
+                  "G": 0,
+                  "B": 0
+                },
+                "ShadowOffsetX": 1.0,
+                "ShadowOffsetY": -1.0,
+                "ShadowEnabled": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 210.0102,
+                  "Y": 22.5
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PositionPercentXEnabled": true,
+                "PositionPercentYEnabled": true,
+                "PrePosition": {
+                  "X": 0.8537,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.2195,
+                  "Y": 0.5778
+                },
+                "LeftMargin": 183.0102,
+                "RightMargin": 8.9898,
+                "TopMargin": 9.5,
+                "BottomMargin": 9.5,
+                "Tag": 687,
+                "ActionTag": 643206186,
+                "Size": {
+                  "X": 54.0,
+                  "Y": 26.0
+                },
+                "Name": "end_time_text",
+                "ctype": "TextObjectData"
+              }
+            ],
+            "ActionTag": -1351488970,
+            "Size": {
+              "X": 246.0,
+              "Y": 45.0
+            },
+            "Name": "end_time_bg_img",
+            "ctype": "ImageViewObjectData"
+          },
+          {
+            "FontSize": 24,
+            "ButtonText": "",
+            "FontResource": {
+              "Type": "Normal",
+              "Path": "Resources/label/FZY4JW.TTF",
+              "Plist": ""
+            },
+            "TextColor": {
+              "R": 80,
+              "G": 30,
+              "B": 20
+            },
+            "DisabledFileData": {
+              "Type": "Normal",
+              "Path": "Resources/button/10213.png",
+              "Plist": ""
+            },
+            "PressedFileData": {
+              "Type": "Normal",
+              "Path": "Resources/button/10213.png",
+              "Plist": ""
+            },
+            "NormalFileData": {
+              "Type": "Normal",
+              "Path": "Resources/button/10213.png",
+              "Plist": ""
+            },
+            "Scale9Enable": true,
+            "Scale9OriginX": 40,
+            "Scale9OriginY": 30,
+            "Scale9Width": 48,
+            "Scale9Height": 4,
+            "OutlineSize": 0,
+            "OutlineColor": {
+              "R": 0,
+              "G": 0,
+              "B": 0
+            },
+            "ShadowColor": {
+              "R": 0,
+              "G": 0,
+              "B": 0
+            },
+            "ShadowOffsetX": 0.0,
+            "ShadowOffsetY": 0.0,
+            "TouchEnable": true,
+            "AnchorPoint": {
+              "ScaleX": 0.5281,
+              "ScaleY": 0.5429
+            },
+            "Position": {
+              "X": 84.9964,
+              "Y": 46.0026
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0885,
+              "Y": 0.0719
+            },
+            "PreSize": {
+              "X": 0.1333,
+              "Y": 0.1
+            },
+            "HorizontalEdge": "LeftEdge",
+            "VerticalEdge": "TopEdge",
+            "LeftMargin": 17.3996,
+            "RightMargin": 814.6004,
+            "TopMargin": 564.743,
+            "BottomMargin": 11.257,
+            "CallBackType": "Touch",
+            "Tag": 835,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/home/union_battle_effect.ExportJson",
+                  "Plist": ""
+                },
+                "IsLoop": true,
+                "IsAutoPlay": true,
+                "CurrentAnimationName": "action_2",
+                "AnchorPoint": {},
+                "Position": {
+                  "X": 64.0,
+                  "Y": 52.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": true,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.8125
+                },
+                "PreSize": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "LeftMargin": 64.0,
+                "RightMargin": 64.0,
+                "TopMargin": 12.0,
+                "BottomMargin": 52.0,
+                "Tag": 840,
+                "ActionTag": 693998481,
+                "Size": {
+                  "X": 0.0,
+                  "Y": 0.0
+                },
+                "Name": "effect_armature",
+                "ctype": "ArmatureNodeObjectData"
+              }
+            ],
+            "ActionTag": -1689045889,
+            "Size": {
+              "X": 128.0,
+              "Y": 64.0
+            },
+            "Name": "result_bt",
+            "ctype": "ButtonObjectData"
+          },
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/misc/60253.png",
+              "Plist": ""
+            },
+            "Scale9OriginX": 36,
+            "Scale9OriginY": 34,
+            "Scale9Width": 38,
+            "Scale9Height": 36,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 57.0,
+              "Y": -138.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.0594,
+              "Y": -0.2156
+            },
+            "PreSize": {
+              "X": 0.1146,
+              "Y": 0.1625
+            },
+            "LeftMargin": 2.0,
+            "RightMargin": 848.0,
+            "TopMargin": 726.0,
+            "BottomMargin": -190.0,
+            "Tag": 836,
+            "ActionTag": 1139871077,
+            "Size": {
+              "X": 110.0,
+              "Y": 104.0
+            },
+            "Name": "cap_img",
+            "ctype": "ImageViewObjectData"
+          },
+          {
+            "ClipAble": false,
+            "BackColorAlpha": 102,
+            "SingleColor": {
+              "R": 150,
+              "G": 200
+            },
+            "FirstColor": {
+              "R": 150,
+              "G": 200
+            },
+            "EndColor": {},
+            "ColorVector": {
+              "ScaleY": 1.0
+            },
+            "Scale9Width": 1,
+            "Scale9Height": 1,
+            "TouchEnable": true,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 183.0,
+              "Y": -147.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.1906,
+              "Y": -0.2297
+            },
+            "PreSize": {
+              "X": 0.0917,
+              "Y": 0.0469
+            },
+            "LeftMargin": 139.0,
+            "RightMargin": 733.0,
+            "TopMargin": 772.0,
+            "BottomMargin": -162.0,
+            "Tag": 841,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60251.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 4,
+                "Scale9OriginY": 6,
+                "Scale9Width": 6,
+                "Scale9Height": 7,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 18.0,
+                  "Y": 15.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.2045,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.1591,
+                  "Y": 0.6333
+                },
+                "LeftMargin": 11.0,
+                "RightMargin": 63.0,
+                "TopMargin": 5.5,
+                "BottomMargin": 5.5,
+                "Tag": 842,
+                "ActionTag": -1924868385,
+                "Size": {
+                  "X": 14.0,
+                  "Y": 19.0
+                },
+                "Name": "hp_img_1",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60251.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 4,
+                "Scale9OriginY": 6,
+                "Scale9Width": 6,
+                "Scale9Height": 7,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 32.0,
+                  "Y": 15.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.3636,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.1591,
+                  "Y": 0.6333
+                },
+                "LeftMargin": 25.0,
+                "RightMargin": 49.0,
+                "TopMargin": 5.5,
+                "BottomMargin": 5.5,
+                "Tag": 843,
+                "ActionTag": 2027020520,
+                "Size": {
+                  "X": 14.0,
+                  "Y": 19.0
+                },
+                "Name": "hp_img_2",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60251.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 4,
+                "Scale9OriginY": 6,
+                "Scale9Width": 6,
+                "Scale9Height": 7,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 46.0,
+                  "Y": 15.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5227,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.1591,
+                  "Y": 0.6333
+                },
+                "LeftMargin": 39.0,
+                "RightMargin": 35.0,
+                "TopMargin": 5.5,
+                "BottomMargin": 5.5,
+                "Tag": 844,
+                "ActionTag": -1120737226,
+                "Size": {
+                  "X": 14.0,
+                  "Y": 19.0
+                },
+                "Name": "hp_img_3",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60251.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 4,
+                "Scale9OriginY": 6,
+                "Scale9Width": 6,
+                "Scale9Height": 7,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 60.0,
+                  "Y": 15.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.6818,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.1591,
+                  "Y": 0.6333
+                },
+                "LeftMargin": 53.0,
+                "RightMargin": 21.0,
+                "TopMargin": 5.5,
+                "BottomMargin": 5.5,
+                "Tag": 845,
+                "ActionTag": 17610985,
+                "Size": {
+                  "X": 14.0,
+                  "Y": 19.0
+                },
+                "Name": "hp_img_4",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60252.png",
+                  "Plist": ""
+                },
+                "Scale9OriginX": 4,
+                "Scale9OriginY": 6,
+                "Scale9Width": 6,
+                "Scale9Height": 7,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 74.0,
+                  "Y": 15.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.8409,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.1591,
+                  "Y": 0.6333
+                },
+                "LeftMargin": 67.0,
+                "RightMargin": 7.0,
+                "TopMargin": 5.5,
+                "BottomMargin": 5.5,
+                "Tag": 846,
+                "ActionTag": 1523759402,
+                "Size": {
+                  "X": 14.0,
+                  "Y": 19.0
+                },
+                "Name": "hp_img_5",
+                "ctype": "ImageViewObjectData"
+              }
+            ],
+            "ActionTag": -214311301,
+            "Size": {
+              "X": 88.0,
+              "Y": 30.0
+            },
+            "Name": "hp_layout",
+            "ctype": "PanelObjectData"
+          }
+        ],
+        "Size": {
+          "X": 960.0,
+          "Y": 640.0
+        },
+        "Name": "newUnionBattleScene",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Default/ImageFile.png",
+        "Resources/button/10213.png",
+        "Resources/home/union_battle_effect.ExportJson",
+        "Resources/home/union_battle_effect0.plist",
+        "Resources/home/union_battle_effect0.png",
+        "Resources/label/FZY4JW.TTF",
+        "Resources/misc/60210.png",
+        "Resources/misc/60251.png",
+        "Resources/misc/60252.png",
+        "Resources/misc/60253.png",
+        "Resources/panel/30087.jpg"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Scene"
+}

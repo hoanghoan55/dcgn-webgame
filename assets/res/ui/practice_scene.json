@@ -1,0 +1,326 @@
+{
+  "ID": "92d1e5f9-4d18-4a5c-89b2-15437f55b987",
+  "Version": "2.3.4",
+  "Name": "practice_scene",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 154,
+        "Children": [
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/9png/20004.png",
+              "Plist": ""
+            },
+            "Scale9Enable": true,
+            "Scale9OriginX": 50,
+            "Scale9OriginY": 50,
+            "Scale9Width": 168,
+            "Scale9Height": 149,
+            "AnchorPoint": {
+              "ScaleX": 0.5
+            },
+            "Position": {
+              "X": 480.0,
+              "Y": 4.992
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.5,
+              "Y": 0.0078
+            },
+            "PreSize": {
+              "X": 0.9073,
+              "Y": 0.875
+            },
+            "HorizontalEdge": "BothEdge",
+            "VerticalEdge": "BothEdge",
+            "LeftMargin": 44.5,
+            "RightMargin": 44.5,
+            "TopMargin": 75.008,
+            "BottomMargin": 4.992,
+            "Tag": 155,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30092.png",
+                  "Plist": ""
+                },
+                "BlendFunc": {
+                  "Src": 1,
+                  "Dst": 771
+                },
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 216.5,
+                  "Y": 280.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.2486,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.2939,
+                  "Y": 0.6571
+                },
+                "LeftMargin": 88.5,
+                "RightMargin": 526.5,
+                "TopMargin": 96.0,
+                "BottomMargin": 96.0,
+                "Tag": 1313,
+                "ActionTag": -1814688828,
+                "Size": {
+                  "X": 256.0,
+                  "Y": 368.0
+                },
+                "Name": "img",
+                "ctype": "SpriteObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30093.png",
+                  "Plist": ""
+                },
+                "BlendFunc": {
+                  "Src": 1,
+                  "Dst": 771
+                },
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 643.5,
+                  "Y": 280.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.7388,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.2939,
+                  "Y": 0.6571
+                },
+                "LeftMargin": 515.5,
+                "RightMargin": 99.5,
+                "TopMargin": 96.0,
+                "BottomMargin": 96.0,
+                "Tag": 1314,
+                "ActionTag": 1613952835,
+                "Size": {
+                  "X": 256.0,
+                  "Y": 368.0
+                },
+                "Name": "img",
+                "ctype": "SpriteObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 216.5,
+                  "Y": 280.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.2486,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.3674,
+                  "Y": 0.7143
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 56.5,
+                "RightMargin": 494.5,
+                "TopMargin": 80.0,
+                "BottomMargin": 80.0,
+                "Tag": 157,
+                "ActionTag": 1099475398,
+                "Size": {
+                  "X": 320.0,
+                  "Y": 400.0
+                },
+                "Name": "map_1_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "ClipAble": false,
+                "BackColorAlpha": 102,
+                "SingleColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "FirstColor": {
+                  "R": 150,
+                  "G": 200
+                },
+                "EndColor": {},
+                "ColorVector": {
+                  "ScaleY": 1.0
+                },
+                "Scale9Width": 1,
+                "Scale9Height": 1,
+                "TouchEnable": true,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 643.5,
+                  "Y": 280.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.7388,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 0.3674,
+                  "Y": 0.7143
+                },
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 483.5,
+                "RightMargin": 67.5,
+                "TopMargin": 80.0,
+                "BottomMargin": 80.0,
+                "Tag": 158,
+                "ActionTag": 1629314808,
+                "Size": {
+                  "X": 320.0,
+                  "Y": 400.0
+                },
+                "Name": "map_2_layout",
+                "ctype": "PanelObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/label/50039.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 485,
+                "Scale9Height": 58,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 435.5,
+                  "Y": 548.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.9786
+                },
+                "PreSize": {
+                  "X": 0.5568,
+                  "Y": 0.1036
+                },
+                "HorizontalEdge": "BothEdge",
+                "LeftMargin": 193.0,
+                "RightMargin": 193.0,
+                "TopMargin": -17.0,
+                "BottomMargin": 519.0,
+                "Tag": 160,
+                "ActionTag": 869601913,
+                "Size": {
+                  "X": 485.0,
+                  "Y": 58.0
+                },
+                "Name": "title_img",
+                "ctype": "ImageViewObjectData"
+              }
+            ],
+            "ActionTag": -1154972579,
+            "Size": {
+              "X": 871.0,
+              "Y": 560.0
+            },
+            "Name": "bg_img",
+            "ctype": "ImageViewObjectData"
+          }
+        ],
+        "Size": {
+          "X": 960.0,
+          "Y": 640.0
+        },
+        "Name": "practiceScene",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/9png/20004.png",
+        "Resources/label/50039.png",
+        "Resources/panel/30092.png",
+        "Resources/panel/30093.png"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Scene"
+}

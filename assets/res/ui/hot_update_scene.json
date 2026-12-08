@@ -1,0 +1,325 @@
+{
+  "ID": "6037b24c-7bc9-48ef-ac3f-f63f17934ba1",
+  "Version": "2.3.4",
+  "Name": "hot_update_scene",
+  "Content": {
+    "Content": {
+      "Animation": {
+        "Duration": 0,
+        "Speed": 1.0,
+        "Timelines": [],
+        "ctype": "TimelineActionData"
+      },
+      "AnimationList": [],
+      "ObjectData": {
+        "Tag": 145,
+        "Children": [
+          {
+            "ClipAble": false,
+            "BackColorAlpha": 102,
+            "SingleColor": {
+              "R": 150,
+              "G": 200
+            },
+            "FirstColor": {
+              "R": 150,
+              "G": 200
+            },
+            "EndColor": {},
+            "ColorVector": {
+              "ScaleY": 1.0
+            },
+            "Scale9Width": 1,
+            "Scale9Height": 1,
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 480.0,
+              "Y": 320.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.5,
+              "Y": 0.5
+            },
+            "PreSize": {
+              "X": 1.0,
+              "Y": 1.0
+            },
+            "HorizontalEdge": "BothEdge",
+            "VerticalEdge": "BothEdge",
+            "Tag": 183,
+            "Children": [
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/panel/30047.jpg",
+                  "Plist": ""
+                },
+                "Scale9Width": 1136,
+                "Scale9Height": 720,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 480.0,
+                  "Y": 320.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.5
+                },
+                "PreSize": {
+                  "X": 1.1833,
+                  "Y": 1.125
+                },
+                "HorizontalEdge": "BothEdge",
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": -88.0,
+                "RightMargin": -88.0,
+                "TopMargin": -40.0,
+                "BottomMargin": -40.0,
+                "Tag": 146,
+                "ActionTag": -552943632,
+                "Size": {
+                  "X": 1136.0,
+                  "Y": 720.0
+                },
+                "Name": "login_bg_img",
+                "ctype": "ImageViewObjectData"
+              },
+              {
+                "FileData": {
+                  "Type": "Normal",
+                  "Path": "Resources/misc/60054.png",
+                  "Plist": ""
+                },
+                "Scale9Width": 817,
+                "Scale9Height": 21,
+                "AnchorPoint": {
+                  "ScaleX": 0.5,
+                  "ScaleY": 0.5
+                },
+                "Position": {
+                  "X": 480.0,
+                  "Y": 96.0
+                },
+                "Scale": {
+                  "ScaleX": 1.0,
+                  "ScaleY": 1.0
+                },
+                "CColor": {},
+                "IconVisible": false,
+                "PrePosition": {
+                  "X": 0.5,
+                  "Y": 0.15
+                },
+                "PreSize": {
+                  "X": 0.851,
+                  "Y": 0.0328
+                },
+                "HorizontalEdge": "BothEdge",
+                "VerticalEdge": "BothEdge",
+                "LeftMargin": 71.5,
+                "RightMargin": 71.5,
+                "TopMargin": 533.5,
+                "BottomMargin": 85.5,
+                "Tag": 162,
+                "Children": [
+                  {
+                    "ProgressInfo": 0,
+                    "ImageFileData": {
+                      "Type": "Normal",
+                      "Path": "Resources/misc/60055.png",
+                      "Plist": ""
+                    },
+                    "AnchorPoint": {
+                      "ScaleX": 0.5,
+                      "ScaleY": 0.5
+                    },
+                    "Position": {
+                      "X": 408.5,
+                      "Y": 10.5
+                    },
+                    "Scale": {
+                      "ScaleX": 1.0,
+                      "ScaleY": 1.0
+                    },
+                    "CColor": {},
+                    "IconVisible": false,
+                    "PrePosition": {
+                      "X": 0.5,
+                      "Y": 0.5
+                    },
+                    "PreSize": {
+                      "X": 1.0,
+                      "Y": 1.0
+                    },
+                    "HorizontalEdge": "BothEdge",
+                    "VerticalEdge": "BothEdge",
+                    "Tag": 163,
+                    "Children": [
+                      {
+                        "FontSize": 20,
+                        "LabelText": "Đang kiểm tra update:0%",
+                        "FontResource": {
+                          "Type": "Normal",
+                          "Path": "Resources/label/FZY4JW.TTF",
+                          "Plist": ""
+                        },
+                        "OutlineColor": {
+                          "R": 0,
+                          "G": 0,
+                          "B": 0
+                        },
+                        "OutlineEnabled": true,
+                        "ShadowColor": {
+                          "G": 127,
+                          "B": 80
+                        },
+                        "ShadowOffsetX": 0.0,
+                        "ShadowOffsetY": 0.0,
+                        "AnchorPoint": {
+                          "ScaleX": 0.5,
+                          "ScaleY": 0.5
+                        },
+                        "Position": {
+                          "X": 408.5,
+                          "Y": 10.5
+                        },
+                        "Scale": {
+                          "ScaleX": 1.0,
+                          "ScaleY": 1.0
+                        },
+                        "CColor": {},
+                        "IconVisible": false,
+                        "PrePosition": {
+                          "X": 0.5,
+                          "Y": 0.5
+                        },
+                        "PreSize": {
+                          "X": 0.1897,
+                          "Y": 1.3333
+                        },
+                        "HorizontalEdge": "BothEdge",
+                        "LeftMargin": 331.0,
+                        "RightMargin": 331.0,
+                        "TopMargin": -3.5,
+                        "BottomMargin": -3.5,
+                        "Tag": 164,
+                        "ActionTag": -2016171846,
+                        "Size": {
+                          "X": 155.0,
+                          "Y": 28.0
+                        },
+                        "Name": "update_percent_text",
+                        "ctype": "TextObjectData"
+                      }
+                    ],
+                    "ActionTag": -1100370682,
+                    "Size": {
+                      "X": 817.0,
+                      "Y": 21.0
+                    },
+                    "Name": "update_loading_bar",
+                    "ctype": "LoadingBarObjectData"
+                  }
+                ],
+                "ActionTag": 1145413272,
+                "Size": {
+                  "X": 817.0,
+                  "Y": 21.0
+                },
+                "Name": "update_bg_img",
+                "ctype": "ImageViewObjectData"
+              }
+            ],
+            "ActionTag": 1882175478,
+            "Size": {
+              "X": 960.0,
+              "Y": 640.0
+            },
+            "Name": "main",
+            "ctype": "PanelObjectData"
+          },
+          {
+            "FileData": {
+              "Type": "Normal",
+              "Path": "Resources/18x.png",
+              "Plist": ""
+            },
+            "BlendFunc": {
+              "Src": 1,
+              "Dst": 771
+            },
+            "AnchorPoint": {
+              "ScaleX": 0.5,
+              "ScaleY": 0.5
+            },
+            "Position": {
+              "X": 140.0,
+              "Y": 590.0
+            },
+            "Scale": {
+              "ScaleX": 1.0,
+              "ScaleY": 1.0
+            },
+            "CColor": {},
+            "IconVisible": false,
+            "PrePosition": {
+              "X": 0.1458,
+              "Y": 0.9219
+            },
+            "PreSize": {
+              "X": 0.2615,
+              "Y": 0.1281
+            },
+            "HorizontalEdge": "LeftEdge",
+            "VerticalEdge": "TopEdge",
+            "LeftMargin": 14.5,
+            "RightMargin": 694.5,
+            "TopMargin": 9.0,
+            "BottomMargin": 549.0,
+            "Tag": 905,
+            "ActionTag": 133081208,
+            "Size": {
+              "X": 251.0,
+              "Y": 82.0
+            },
+            "Name": "Sprite_1",
+            "ctype": "SpriteObjectData"
+          }
+        ],
+        "Size": {
+          "X": 960.0,
+          "Y": 640.0
+        },
+        "Name": "loginScene",
+        "ctype": "SingleNodeObjectData"
+      },
+      "UsedResources": [
+        "Resources/18x.png",
+        "Resources/label/FZY4JW.TTF",
+        "Resources/misc/60054.png",
+        "Resources/misc/60055.png",
+        "Resources/panel/30047.jpg"
+      ],
+      "ctype": "GameFileData"
+    }
+  },
+  "Type": "Scene"
+}

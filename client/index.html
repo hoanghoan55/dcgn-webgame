@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Đại Chiến Nhẫn Giả — Rebuild</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">忍</span>
+      <span>ĐẠI CHIẾN NHẪN GIẢ<small>NARUTO · REBUILD CLIENT</small></span>
+    </div>
+    <div class="res">
+      <span class="pill">🪙 <b id="uiCoins">0</b></span>
+      <span class="pill">💎 <b id="uiGems">0</b></span>
+    </div>
+  </header>
+
+  <nav class="nav" id="nav">
+    <button data-screen="home" class="active">Trang chủ</button>
+    <button data-screen="roster">Bộ sưu tập</button>
+    <button data-screen="team">Đội hình</button>
+    <button data-screen="stages">Phó bản</button>
+    <button data-screen="arena">Đấu trường</button>
+    <button data-screen="gacha">Chiêu mộ</button>
+  </nav>
+
+  <!-- HOME -->
+  <section class="screen active" id="screen-home">
+    <div class="hero" id="hero" style="background-image:url('../apk/assets/res/ui/Resources/map/80001.jpg')">
+      <div class="veil"></div>
+      <div class="content">
+        <h1>Tập hợp <span>Nhẫn Giả</span><br>Bảo vệ Làng Lá</h1>
+        <p>Hóa thân thủ lĩnh, chiêu mộ hơn 70 nhẫn giả, xây dựng đội hình và chinh phục phó bản bám sát cốt truyện. Đấu theo lượt, kích hoạt tuyệt kỹ nhẫn thuật.</p>
+        <div class="row">
+          <button class="btn" id="heroPlay">Vào Phó Bản</button>
+          <button class="btn ghost" id="heroTeam">Xếp Đội Hình</button>
+        </div>
+      </div>
+    </div>
+    <div class="quick">
+      <button class="q" data-go="stages"><div class="ic">🗺️</div><b>Phó Bản PvE</b><small>Vượt ải theo cốt truyện</small></button>
+      <button class="q" data-go="arena"><div class="ic">⚔️</div><b>Đấu Trường 3v3</b><small>So tài cùng AI</small></button>
+      <button class="q" data-go="roster"><div class="ic">📖</div><b>Bộ Sưu Tập</b><small id="uiOwned">0 nhẫn giả</small></button>
+      <button class="q" data-go="gacha"><div class="ic">🎴</div><b>Chiêu Mộ</b><small>Triệu hồi nhẫn giả mới</small></button>
+    </div>
+  </section>
+
+  <!-- ROSTER -->
+  <section class="screen" id="screen-roster">
+    <h2 class="section">Bộ Sưu Tập Nhẫn Giả</h2>
+    <p class="muted" style="margin-bottom:12px">Chạm vào nhân vật để xem chỉ số &amp; 4 kỹ năng.</p>
+    <div class="grid" id="rosterGrid"></div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="screen" id="screen-team">
+    <h2 class="section">Đội Hình Xuất Chiến</h2>
+    <p class="muted" style="margin-bottom:12px">Chọn tối đa 3 nhẫn giả. Chạm ô trống để thêm, chạm nhân vật để bỏ.</p>
+    <div class="slots" id="teamSlots"></div>
+    <h2 class="section">Kho Nhẫn Giả</h2>
+    <div class="grid" id="teamPool"></div>
+  </section>
+
+  <!-- STAGES -->
+  <section class="screen" id="screen-stages">
+    <h2 class="section">Phó Bản Cốt Truyện</h2>
+    <div class="stagelist" id="stageList"></div>
+  </section>
+
+  <!-- ARENA -->
+  <section class="screen" id="screen-arena">
+    <h2 class="section">Đấu Trường 3v3</h2>
+    <div class="gacha">
+      <div class="big">⚔️ Đấu Trường Nhẫn Giả</div>
+      <p class="muted">Đội hình của bạn sẽ đối đầu với một đội ngẫu nhiên cùng cấp. Thắng để nhận vàng &amp; điểm xếp hạng.</p>
+      <div style="margin-top:16px">
+        <button class="btn" id="arenaFight">Khiêu Chiến</button>
+        <button class="btn ghost" id="arenaTeam">Sửa Đội Hình</button>
+      </div>
+      <div class="muted" style="margin-top:14px">Thắng: <b id="arenaWins" style="color:var(--gold)">0</b></div>
+    </div>
+  </section>
+
+  <!-- GACHA -->
+  <section class="screen" id="screen-gacha">
+    <h2 class="section">Chiêu Mộ Nhẫn Giả</h2>
+    <div class="gacha">
+      <div class="big">🎴 Triệu Hồi</div>
+      <p class="muted">Mỗi lượt tốn 200 vàng. Nhận ngẫu nhiên một nhẫn giả chưa sở hữu.</p>
+      <div style="margin-top:14px"><button class="btn" id="gachaOne">Triệu Hồi · 200 🪙</button></div>
+      <div class="result" id="gachaResult"></div>
+    </div>
+  </section>
+</div>
+
+<!-- BATTLE -->
+<div id="battle">
+  <div class="bstage" id="bstage">
+    <div class="bhud">
+      <span class="title" id="bTitle">Chiến đấu</span>
+      <button class="retreat" id="bRetreat">Rút lui</button>
+    </div>
+    <div class="battlemsg" id="bMsg"></div>
+    <div class="bfield">
+      <div class="bside ally" id="sideAlly"></div>
+      <div class="bside enemy" id="sideEnemy"></div>
+    </div>
+    <div id="battleEnd">
+      <div class="box">
+        <h3 id="endTitle">Chiến Thắng</h3>
+        <div class="rw" id="endReward"></div>
+        <button class="btn" id="endClose">Tiếp tục</button>
+      </div>
+    </div>
+  </div>
+  <div class="bbottom">
+    <div class="turninfo" id="turnInfo"><span class="dot"></span>...</div>
+    <div class="skills" id="skillBar"></div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+  <div class="box">
+    <button class="close" id="modalClose">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="armature.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

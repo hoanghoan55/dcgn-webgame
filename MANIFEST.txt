@@ -1,0 +1,38 @@
+ĐẠI CHIẾN NHẪN GIẢ - WEBGAME ASSET PACK
+========================================
+Nguồn: APK gốc (Cocos2d-JS 3.8, package vn.daichienng.gg).
+
+CẤU TRÚC
+--------
+client/                 Web remake CHẠY ĐƯỢC (mở qua http server). Gồm:
+  index.html, game.js, data.js   - game web (roster/team/PvE/PvP/dragonbones)
+  armature.js                    - player CocoStudio Armature (đọc ExportJson + atlas json + png)
+  assets/atlas/                  - 40 atlas nhân vật ĐÃ GIẢI MÃ (.png) + frames (.json) + manifest.json
+assets/res/ui/                  - UI Cocos Studio gốc: *.json (scene/panel) + Resources/ (texture PNG/JPG, font FZY4JW.TTF)
+assets/res/battle/background/   - 62 nền chiến đấu 101..162.jpg
+assets/res/img/                 - 699 icon (đầu nhân vật, item...)
+assets/res/skill/               - icon kỹ năng
+assets/res/friendship/          - 72 sprite chibi full-body (1..79)
+assets/res/sound/music/         - 9 BGM (login/home/battle/boss/pvp...)
+assets/res/sound/effect/        - 534 SFX
+assets/res/armatures/           - ExportJson + .plist cho 40 tướng + manifest.json (anim + tên atlas)
+docs/                           - REPORT.md, server-routes.txt (224 route pomelo), symbols.txt, logic_strings.txt, client_info.properties
+
+LƯU Ý QUAN TRỌNG
+----------------
+- PNG atlas GỐC trong res/armatures của APK bị mã hoá 80 byte đầu -> KHÔNG dùng trực tiếp.
+  Bản đã giải mã nằm ở client/assets/atlas/<atlas>.png (khớp manifest.json).
+- Cách render nhân vật: xem client/armature.js (dùng ExportJson + atlas frames json + png đã giải mã).
+- UI scene format: Cocos Studio v2.3.4. Cấu trúc: Content.Content.ObjectData (cây node).
+  Node: ctype (ImageViewObjectData/PanelObjectData/TextObjectData/ButtonObjectData/...),
+  Position{X,Y} (gốc dưới-trái, y-up), Size{X,Y}, AnchorPoint{ScaleX,ScaleY}, Scale,
+  FileData{Path} -> tải file tại assets/res/ui/<Path>.
+  Text: LabelText, FontSize, FontResource{Path:'Resources/label/FZY4JW.TTF'}.
+  Design resolution scene login = 960x640 (fit-height, scale = screenH/640).
+- Lối chơi/route server gốc: docs/server-routes.txt (Pomelo). Server thật đã chết -> phải tái dựng.
+- logic.jsc là BYTECODE SpiderMonkey (không kèm), nên không có source JS gốc.
+
+MỤC TIÊU GỢI Ý
+--------------
+Dùng asset + client mẫu để dựng webgame: màn Login (login_scene.json + panel/30047.jpg + nút Start armature ui_effect_begin_game),
+sảnh Home (home_scene.json), đội hình, đấu theo lượt PvE/PvP bằng armature đã giải mã + BGM/SFX gốc.
